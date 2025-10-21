@@ -1,0 +1,6 @@
+@Abinash_Sasikumar_Library_Project_HostAddress = http://localhost:5127
+
+GET {{Abinash_Sasikumar_Library_Project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
